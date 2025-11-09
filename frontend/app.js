@@ -1,4 +1,4 @@
-const API = '/api/campaigns';
+const API = 'https://campaign-tracker-1-kejx.onrender.com/api/campaigns';
 
 // Fetch all campaigns
 async function fetchCampaigns() {
