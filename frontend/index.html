@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campaign Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Campaign Tracker</h1>
+    <p>Manage and monitor all your campaigns in one place</p>
+  </header>
+
+  <main id="main-content" class="container">
+    <button id="openModalBtn" class="btn-primary">+ Add Campaign</button>
+    <p id="summary" class="summary">Loading...</p>
+
+    <table id="campaign-table">
+      <thead>
+        <tr>
+          <th>Campaign Name</th>
+          <th>Start Date</th>
+          <th>End Date</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </main>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal" class="close">&times;</span>
+      <h2>Add New Campaign</h2>
+      <form id="campaign-form">
+        <label>Campaign Name</label>
+        <input type="text" name="name" required />
+
+        <label>Start Date</label>
+        <input type="date" name="startDate" required />
+
+        <label>End Date</label>
+        <input type="date" name="endDate" required />
+
+        <label>Status</label>
+        <select name="status" required>
+          <option value="Active">Active</option>
+          <option value="Paused">Paused</option>
+          <option value="Completed">Completed</option>
+        </select>
+
+        <div class="add-campaign-section">
+          <button type="submit" class="btn-primary modal-add-btn">Add Campaign</button>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
